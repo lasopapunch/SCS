@@ -1,0 +1,13 @@
+ScrollBar {
+    property real barWidth: 6.0
+    policy: ScrollBar.AsNeeded
+    minimumSize: 0.1
+    contentItem: Rectangle {
+        implicitWidth: barWidth
+        radius: width / 2.0
+    }
+    background: Rectangle {
+        implicitWidth: barWidth
+        color: 'transparent'//Colors.background
+    }
+}

@@ -1,0 +1,30 @@
+<RCC>
+    <qresource prefix="/resources">
+        <file>fonts/CenturyGothicPaneuropeanBold.ttf</file>
+	<file>fonts/CenturyGothicPaneuropeanRegular.ttf</file>
+	<file>fonts/CenturyGothicPaneuropeanSemiBold.ttf</file>
+	<file>img/trash.png</file>
+	<file>img/screen.png</file>
+	<file>img/screen_vertical.png</file>
+	<file>img/SCSLogo.png</file>
+	<file>img/SCSLogo_dark.png</file>
+	<file>img/minimize.png</file>
+	<file>img/close.png</file>
+	<file>img/checked.png</file>
+	<file>img/search.png</file>
+	<file>img/add.png</file>
+	<file>img/slider.png</file>
+	<file>img/wheel.png</file>
+	<file>img/eye.png</file>
+	<file>img/noeye.png</file>
+	<file>img/icons/pin-cafe.svg</file>
+	<file>img/icons/pin-culture.svg</file>
+	<file>img/icons/pin-education.svg</file>
+	<file>img/icons/pin-kids.svg</file>
+	<file>img/icons/pin-nature.svg</file>
+	<file>img/icons/pin-pamat.svg</file>
+	<file>img/icons/pin-rent.svg</file>
+	<file>img/icons/pin-sosedi.svg</file>
+	<file>img/icons/pin-sport.svg</file>
+    </qresource>
+</RCC>
